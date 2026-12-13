@@ -2,7 +2,7 @@
 
 released at 2025-07-21 18:40:54 KST
 
-updated at 2026-11-20 00:14:29 KST
+updated at 2026-12-13 13:19:40 KST
 
 |[github pages](https://velog.io/tags/github-pages)|
 |----|

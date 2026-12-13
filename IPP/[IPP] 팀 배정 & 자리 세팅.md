@@ -2,7 +2,7 @@
 
 released at 2025-08-09 23:52:40 KST
 
-updated at 2026-12-10 08:35:47 KST
+updated at 2026-12-13 10:01:15 KST
 
 |[IPP](https://velog.io/tags/IPP)|
 |----|
