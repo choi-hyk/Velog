@@ -2,7 +2,7 @@
 
 released at 2026-05-16 15:16:14 KST
 
-updated at 2026-12-12 06:44:27 KST
+updated at 2026-12-14 13:46:53 KST
 
 # 다시 취준 개발자로 돌아오며
 

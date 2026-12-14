@@ -2,7 +2,7 @@
 
 released at 2025-07-15 16:53:15 KST
 
-updated at 2026-10-22 01:26:48 KST
+updated at 2026-12-14 13:47:03 KST
 
 ### *늦게나마 시작해 보는 Velog*
 
