@@ -2,7 +2,7 @@
 
 released at 2025-07-22 16:20:17 KST
 
-updated at 2026-12-12 03:12:59 KST
+updated at 2026-12-18 11:10:33 KST
 
 |[Design Pattern](https://velog.io/tags/Design-Pattern)|
 |----|
